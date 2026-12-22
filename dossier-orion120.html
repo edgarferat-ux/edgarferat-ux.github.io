@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dossier Technique ORION-120 · Edgar Ferat</title>
+  <meta name="description" content="Dossier d'ingénierie et d'étude aéronautique du drone monoplan ORION-120 (1,20 m) par Edgar Ferat : XFLR5, RDM PLA+ sous 6 g, SolidWorks LW-PLA et avionique INAV.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/tailwind-compiled.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="selection:bg-orange-500/20 selection:text-orange-200">
+
+  <header class="sticky top-0 z-50 bg-[#0b0d14]/90 backdrop-blur border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between text-sm">
+      <a href="index.html#orion" class="btn btn-secondary text-xs">← Retour au portfolio</a>
+      <span class="hidden sm:inline font-mono text-xs t2">Dossier d'Ingénierie · Projet ORION-120</span>
+      <a href="https://github.com/edgarferat-ux/ORION-120" target="_blank" class="btn btn-primary text-xs">Dépôt GitHub</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-16 space-y-12">
+
+    <!-- En-tête -->
+    <section class="border-b hairline pb-10">
+      <p class="eyebrow mb-3">Auteur : Edgar Ferat · Projet personnel démarré en novembre 2026 · Cycle en V</p>
+      <h1 class="text-3xl sm:text-4xl font-medium tracking-[-0.02em] t1">Dossier d'Ingénierie — Drone ORION-120 (1,20 m)</h1>
+      <p class="mt-4 t2 max-w-3xl leading-relaxed">
+        Conception complète d'un drone monoplan à aile haute, empennage en V et hélice propulsive dédié à l'observation FPV d'endurance (cible &ge; 30 min). Projet conduit selon une démarche de bureau d'études : cahier des charges chiffré (18 exigences), source unique de paramètres Python, études XFoil/VLM2 sous XFLR5 v6.62, calculs RDM et journal de bord de traçabilité.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 text-xs font-mono">
+        <div class="card p-4 border-t-2 border-t-emerald-500">
+          <div class="text-emerald-400 uppercase font-semibold mb-1">Phases 0–2 · Validées (PDR)</div>
+          <p class="t2 leading-relaxed">Cahier des charges, sélection de profils XFoil (Re = 140 000), centrage VLM2 et calculs RDM sous 6 g.</p>
+        </div>
+        <div class="card p-4 border-t-2 border-t-orange-500">
+          <div class="text-orange-400 uppercase font-semibold mb-1">Phase 3 · En cours</div>
+          <p class="t2 leading-relaxed">Modélisation CAO sous SolidWorks des 3 tronçons d'ailes LW-PLA (plateau 220 mm) et du fuselage pod + poutre.</p>
+        </div>
+        <div class="card p-4 border-t-2 border-t-slate-500">
+          <div class="text-slate-300 uppercase font-semibold mb-1">Phases 4–6 · Planifiées</div>
+          <p class="t2 leading-relaxed">Impression 3D, essais statiques de voilure (4 g / 6 g), intégration Matek F405-WING-V2 sous INAV et vols d'essais.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plan coté SVG + Caractéristiques -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-8 card p-4 sm:p-6">
+        <svg class="drawing w-full h-auto" viewBox="-720 -330 1440 1030" role="img" aria-label="Vue de dessus cotée du drone ORION-120">
+          <polygon class="outline" points="-600,-32.5 0,-50 600,-32.5 600,97.5 0,150 -600,97.5"/>
+          <line class="axis" x1="-590" y1="0" x2="590" y2="0"/>
+          <polygon class="outline" points="-200,530 0,517.5 200,530 200,610 0,647.5 -200,610"/>
+          <rect class="outline" x="-6" y="160" width="12" height="490" rx="3"/>
+          <path class="outline" d="M0,-262 C24,-258 32,-200 32,-140 L32,150 C32,166 20,172 0,172 C-20,172 -32,166 -32,150 L-32,-140 C-32,-200 -24,-258 0,-262 Z"/>
+          <line x1="-78" y1="186" x2="78" y2="186" stroke="#7a8296" stroke-width="3" stroke-linecap="round"/>
+
+          <g transform="translate(0,15)">
+            <circle class="cg-ring" r="13"/>
+            <path class="cg-fill" d="M0,0 L13,0 A13,13 0 0,1 0,13 Z"/>
+            <path class="cg-fill" d="M0,0 L-13,0 A13,13 0 0,1 0,-13 Z"/>
+          </g>
+          <polyline class="dim" points="14,24 150,250 180,250"/>
+          <text x="188" y="256" font-size="18">CG à 80 mm du bord d'attaque</text>
+          <text x="188" y="280" font-size="16" fill="#7a8296">marge statique 12 % (Xnp = 100,3 mm)</text>
+
+          <line class="ext" x1="-600" y1="-40" x2="-600" y2="-205"/>
+          <line class="ext" x1="600" y1="-40" x2="600" y2="-205"/>
+          <line class="dim" x1="-600" y1="-190" x2="600" y2="-190"/>
+          <line class="dim" x1="-608" y1="-182" x2="-592" y2="-198"/>
+          <line class="dim" x1="592" y1="-182" x2="608" y2="-198"/>
+          <text x="0" y="-202" font-size="20" text-anchor="middle" fill="#eef0f5">1 200</text>
+
+          <line class="ext" x1="606" y1="-32.5" x2="672" y2="-32.5"/>
+          <line class="ext" x1="606" y1="97.5" x2="672" y2="97.5"/>
+          <line class="dim" x1="660" y1="-32.5" x2="660" y2="97.5"/>
+          <line class="dim" x1="652" y1="-24.5" x2="668" y2="-40.5"/>
+          <line class="dim" x1="652" y1="105.5" x2="668" y2="89.5"/>
+          <text x="684" y="38" font-size="20" fill="#eef0f5">130</text>
+
+          <line class="ext" x1="-36" y1="-50" x2="-150" y2="-50"/>
+          <line class="ext" x1="-36" y1="150" x2="-150" y2="150"/>
+          <line class="dim" x1="-138" y1="-50" x2="-138" y2="150"/>
+          <line class="dim" x1="-146" y1="-42" x2="-130" y2="-58"/>
+          <line class="dim" x1="-146" y1="158" x2="-130" y2="142"/>
+          <text x="-150" y="56" font-size="20" text-anchor="end" fill="#eef0f5">200</text>
+
+          <line class="ext" x1="-260" y1="0" x2="-330" y2="0"/>
+          <line class="ext" x1="-210" y1="550" x2="-330" y2="550"/>
+          <line class="dim" x1="-318" y1="0" x2="-318" y2="550"/>
+          <line class="dim" x1="-326" y1="8" x2="-310" y2="-8"/>
+          <line class="dim" x1="-326" y1="558" x2="-310" y2="542"/>
+          <text x="-332" y="282" font-size="20" text-anchor="end" fill="#eef0f5">550</text>
+          <text x="-332" y="306" font-size="15" text-anchor="end" fill="#7a8296">bras de levier</text>
+
+          <polyline class="dim" points="420,0 455,-90 475,-90"/>
+          <text x="480" y="-84" font-size="15">clés PLA+ 14→8 mm</text>
+          <polyline class="dim" points="200,570 260,570"/>
+          <text x="270" y="566" font-size="18">empennage en V, NACA 0009</text>
+          <text x="270" y="590" font-size="16" fill="#7a8296">423 cm², dièdre 37°, calage -2,2°</text>
+          <polyline class="dim" points="78,186 130,140 160,140"/>
+          <text x="168" y="146" font-size="16">hélice propulsive</text>
+        </svg>
+        <p class="mt-3 text-xs font-mono t3 text-center">Vue de dessus cotée · Cotes en mm · Centrage fixé à Xcg = 80 mm</p>
+      </div>
+
+      <div class="lg:col-span-4 card p-6">
+        <h2 class="text-xs font-mono uppercase tracking-wider text-orange-400 font-semibold mb-4">Paramètres figés</h2>
+        <table class="spec w-full text-xs">
+          <tr><td>Envergure / Surface</td><td>1,20 m / 19,8 dm²</td></tr>
+          <tr><td>Allongement / Effilement</td><td>7,27 / 0,65</td></tr>
+          <tr><td>Masse max (MTOW)</td><td>1,10 kg</td></tr>
+          <tr><td>Charge alaire</td><td>55,6 g/dm²</td></tr>
+          <tr><td>Profil aile / empennage</td><td>SD7037 / NACA 0009</td></tr>
+          <tr><td>Vrillage saumon</td><td>-1,5°</td></tr>
+          <tr><td>Point neutre / Xcg</td><td>100,3 mm / 80,0 mm</td></tr>
+          <tr><td>Marge statique</td><td>12,0 % CMA</td></tr>
+          <tr><td>Vitesse décrochage Vs</td><td>8,99 m/s</td></tr>
+          <tr><td>CD0 / Oswald e</td><td>0,035 (calc. 0,0326) / 0,80</td></tr>
+          <tr><td>Finesse max estimée</td><td>11,4</td></tr>
+          <tr><td>Autonomie théorique</td><td>46 min (3S 3000) / 62 min (3S 4200)</td></tr>
+          <tr><td>Facteur de charge ultime</td><td>6 g</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- Détails Aérodynamique & Structure -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="card p-6 space-y-3">
+        <h2 class="text-base font-medium t1">1. Étude aérodynamique (XFoil &amp; VLM2 à Re = 140 000)</h2>
+        <ul class="list text-xs space-y-2">
+          <li><strong>Comparatif de 4 profils :</strong> Le <strong>SD7037</strong> l'emporte (Cl/Cd = 55,4 en croisière à Cl = 0,64, finesse 2D max 64,5, Cl,max = 1,260 doux) devant MH 32 (54,4), Clark Y (47,8) et E387 (43,0 en croisière).</li>
+          <li><strong>Recalibrage de stabilité :</strong> La dérivée longitudinale dCm/dCL = -0,2110 place le point neutre à <strong>100,3 mm</strong>. L'initialisation à 65 mm (21,1 % trop piqueur) a été ramenée à <strong>Xcg = 80 mm</strong> pour centrer la marge statique à <strong>12,0 %</strong> avec un calage d'empennage de -2,2°.</li>
+          <li><strong>Sécurité en décrochage :</strong> Vrillage géométrique de -1,5° au saumon plaçant le pic de portance locale à y = ±123 mm afin de faire décrocher l'emplanture avant les ailerons.</li>
+        </ul>
+      </div>
+
+      <div class="card p-6 space-y-3">
+        <h2 class="text-base font-medium t1">2. Structure RDM &amp; Clés d'ailes imprimées (PLA+ sans carbone)</h2>
+        <ul class="list text-xs space-y-2">
+          <li><strong>Architecture sans carbone :</strong> Voilure en LW-PLA découpée en 3 tronçons (&le; 200 mm par demi-aile) reliés par des tubes/clés étagés en PLA+ imprimés à plat (avec méplat anti-rotation pour éviter le délaminage).</li>
+          <li><strong>Emplanture (y = 0 mm, Mf = 8,24 N·m à 6 g) :</strong> Tube Ø 14/6 mm → contrainte de flexion σ = <strong>31,7 MPa</strong> pour 45 MPa admissibles (<strong>marge +42 %</strong>).</li>
+          <li><strong>Jonctions externes :</strong> y = 200 mm en Ø 12/5 mm (σ = 19,0 MPa, marge +137 %) et y = 400 mm en Ø 8 mm plein (σ = 11,5 MPa, marge +292 %). Masse totale des clés : 119,4 g.</li>
+          <li><strong>Avionique prévue :</strong> Contrôleur Matek F405-WING-V2 (INAV), GPS/boussole M10Q-5883 (failsafe RTH), récepteur ELRS RP1 et servos EMAX ES3352 (essais statiques et Blackbox préparés).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Courbes -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="card p-4">
+        <a href="assets/images/orion120_performances.png" target="_blank" class="figure bg-white rounded p-1 block">
+          <img src="assets/images/orion120_performances.png" alt="Courbes de puissance et d'autonomie calculées du drone ORION-120" class="w-full h-auto object-contain">
+        </a>
+        <p class="mt-3 text-xs t3">Puissance électrique et autonomie théorique estimées sous Python (MTOW 1,10 kg, avionique 10 W).</p>
+      </div>
+      <div class="card p-4">
+        <a href="assets/images/orion120_polaire.png" target="_blank" class="figure bg-white rounded p-1 block">
+          <img src="assets/images/orion120_polaire.png" alt="Polaire parabolique estimée de l'avion complet ORION-120" class="w-full h-auto object-contain">
+        </a>
+        <p class="mt-3 text-xs t3">Polaire parabolique estimée de l'appareil complet (CD0 = 0,035, facteur d'Oswald e = 0,80).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t hairline py-8 text-xs font-mono t3">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© 2026 Edgar Ferat · Dossier Technique ORION-120</span>
+      <a href="index.html" class="hover:text-white transition">Retour au portfolio principal</a>
+    </div>
+  </footer>
+
+</body>
+</html>

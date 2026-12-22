@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Ferat · Métrologie, Instrumentation &amp; Essais R&amp;D · BUT Mesures Physiques</title>
+  <meta name="description" content="Portfolio technique d'Edgar Ferat (BUT Mesures Physiques, Techniques d'Instrumentation, IUT de Blois) : Métrologie 3D, Instrumentation et Essais R&amp;D. Stage dès mars 2027 (extensible CDD/intérim) et alternance sept. 2027.">
+  <meta property="og:title" content="Edgar Ferat · Métrologie, Instrumentation &amp; Essais R&amp;D">
+  <meta property="og:description" content="Métrologie 3D EN 9100 (STSI), sonde échographique CND (VERMON), accréditation ISO/IEC 17025 (FLORA-LAB) et conception aéronautique ORION-120.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://edgarferat-ux.github.io/">
+  <meta property="og:image" content="https://edgarferat-ux.github.io/assets/images/sonde_impedance_bode100.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/tailwind-compiled.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="selection:bg-orange-500/20 selection:text-orange-200">
+
+  <!-- En-tête sobre -->
+  <header class="sticky top-0 z-50 bg-[#0b0d14]/90 backdrop-blur border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between text-sm">
+      <a href="#" class="font-medium tracking-tight t1 hover:text-white transition">Edgar Ferat</a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-mono t2">
+        <a href="#metrologie" class="hover:text-white transition">Métrologie STSI</a>
+        <a href="#sonde" class="hover:text-white transition">Sonde CND (VERMON)</a>
+        <a href="#orion" class="hover:text-white transition">Drone ORION-120</a>
+        <a href="#floralab" class="hover:text-white transition">FLORA-LAB 17025</a>
+        <a href="#booster" class="hover:text-white transition">Booster 24h</a>
+        <a href="#competences" class="hover:text-white transition">Compétences IUT MP</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="CV_Edgar_Ferat.pdf" target="_blank" class="btn btn-secondary text-xs">CV en PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero : Edgar Ferat & Aperçu technique interactif des travaux -->
+  <section class="border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <p class="eyebrow">BUT Mesures Physiques · 3e année · IUT de Blois (Techniques d'Instrumentation)</p>
+        <h1 class="text-4xl sm:text-5xl font-medium tracking-[-0.02em] t1 leading-tight">
+          Edgar Ferat
+        </h1>
+        <p class="text-lg t2 leading-relaxed">
+          Je mesure au micron et je conçois ce qui vole. Je recherche un stage de 15 semaines en métrologie, instrumentation ou essais R&amp;D dès mars 2027 (extensible en CDD/intérim l'été), puis une alternance en école d'ingénieurs aéronautique à partir de septembre 2027 (1 à 2 ans).
+        </p>
+
+        <!-- Calendrier de recrutement -->
+        <div class="card p-4 divide-y divide-[#1e2330] text-sm">
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Stage de fin de BUT</span>
+            <span class="font-mono t1 font-medium text-orange-400">15 mars – 25 juin 2027 · 15 sem. (extensible CDD/intérim)</span>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Alternance ingénieur</span>
+            <span class="font-mono t1 font-medium text-orange-400">sept. 2027 · 1 à 2 ans</span>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Statut &amp; mobilité</span>
+            <span class="font-mono t1 font-medium">Nationalité française (éligible habilitation) · Permis B</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="CV_Edgar_Ferat.pdf" target="_blank" class="btn btn-primary">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            Télécharger le CV
+          </a>
+          <a href="#sonde" class="btn btn-secondary">Projet Sonde CND</a>
+          <a href="#orion" class="btn btn-secondary">Projet ORION-120</a>
+        </div>
+      </div>
+
+      <!-- Sélecteur interactif des réalisations techniques -->
+      <div class="lg:col-span-6">
+        <div class="card p-4 bg-[#0d1018]">
+          <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-[#1e2330]">
+            <span class="text-[11px] font-mono uppercase tracking-wider text-orange-400 font-semibold">Banc &amp; Conception</span>
+            <div class="flex items-center gap-1.5" role="tablist" aria-label="Aperçu des projets">
+              <button type="button" data-hero-tab="sonde" aria-selected="true" class="px-2.5 py-1 rounded text-[11px] font-mono border border-orange-500/50 bg-[#1a1e28] text-white transition cursor-pointer">Sonde CND</button>
+              <button type="button" data-hero-tab="orion" aria-selected="false" class="px-2.5 py-1 rounded text-[11px] font-mono border border-transparent text-slate-400 hover:text-white transition cursor-pointer">ORION-120</button>
+              <button type="button" data-hero-tab="stsi" aria-selected="false" class="px-2.5 py-1 rounded text-[11px] font-mono border border-transparent text-slate-400 hover:text-white transition cursor-pointer">MMT STSI</button>
+            </div>
+          </div>
+
+          <!-- Panneau 1 : Sonde CND Bode 100 -->
+          <div data-hero-panel="sonde" class="space-y-4">
+            <a href="#sonde" class="figure bg-[#0b0d14] rounded p-1 block">
+              <img src="assets/images/sonde_impedance_bode100.png" alt="Spectre d'impédance comparatif Bode 100 pastilles PZT-5A" class="w-full h-56 object-contain">
+            </a>
+            <div class="grid grid-cols-3 gap-2 text-center font-mono">
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold text-orange-400">6,51 MHz</div>
+                <div class="text-[10px] t3 mt-0.5">fs pastille 195 µm</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">1,45 Ω</div>
+                <div class="text-[10px] t3 mt-0.5">résistance série Rs</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">4 101 m/s</div>
+                <div class="text-[10px] t3 mt-0.5">célérité PZT-5A</div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center text-[11px] font-mono t3">
+              <span>Analyseur OMICRON Bode 100 · Partenariat VERMON</span>
+              <a href="#sonde" class="text-orange-400 hover:underline">Voir l'étude &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Panneau 2 : Drone ORION-120 -->
+          <div data-hero-panel="orion" class="space-y-4 hidden">
+            <a href="#orion" class="figure bg-white rounded p-1 block">
+              <img src="assets/images/orion120_performances.png" alt="Performances aérodynamiques et autonomie du drone ORION-120" class="w-full h-56 object-contain">
+            </a>
+            <div class="grid grid-cols-3 gap-2 text-center font-mono">
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold text-orange-400">Cl/Cd = 55,4</div>
+                <div class="text-[10px] t3 mt-0.5">profil SD7037 (XFoil)</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">12,0 %</div>
+                <div class="text-[10px] t3 mt-0.5">marge statique (CG 80)</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">+42 % (6 g)</div>
+                <div class="text-[10px] t3 mt-0.5">clés PLA+ sans carbone</div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center text-[11px] font-mono t3">
+              <span>XFLR5 &amp; Python · CAO SolidWorks en cours</span>
+              <a href="dossier-orion120.html" class="text-orange-400 hover:underline">Dossier technique &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Panneau 3 : Métrologie STSI -->
+          <div data-hero-panel="stsi" class="space-y-4 hidden">
+            <a href="#metrologie" class="figure bg-[#05070a] rounded block">
+              <img src="assets/images/stsi_mmt_wenzel_lh65.jpg" alt="Contrôle tridimensionnel sur machine à mesurer Wenzel LH 65 chez STSI" class="w-full h-56 object-cover">
+            </a>
+            <div class="grid grid-cols-3 gap-2 text-center font-mono">
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold text-orange-400">Wenzel LH 65</div>
+                <div class="text-[10px] t3 mt-0.5">Metrosoft Quartis</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">±0,0025 mm</div>
+                <div class="text-[10px] t3 mt-0.5">incertitude GUM (k=2)</div>
+              </div>
+              <div class="p-2 rounded bg-[#131722] border border-[#1e2330]">
+                <div class="text-xs font-semibold t1">EN 9100 / FAI</div>
+                <div class="text-[10px] t3 mt-0.5">Safran · MBDA · DGA</div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center text-[11px] font-mono t3">
+              <span>Stage STSI &amp; Gillet Décolletage · 11 semaines</span>
+              <a href="#metrologie" class="text-orange-400 hover:underline">Voir le stage &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bandeau Équipements & Référentiels -->
+  <section class="border-b hairline bg-[#0d1018]">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-3 text-[11px] font-mono t2">
+      <span class="text-orange-400 font-semibold uppercase tracking-wider">Parc d'instrumentation &amp; normes maîtrisés :</span>
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="px-2.5 py-1 rounded bg-[#131722] border border-[#1e2330] t1">MMT Wenzel LH 65 (Quartis)</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border border-[#1e2330] t1">Analyseur RF Bode 100</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border border-[#1e2330] t1">Keysight 100 Méch/s (pyvisa/SCPI)</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border border-[#1e2330] t1">Jasco FP-8200</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border border-[#1e2330] t1">INSTRON · DRX · Vickers</span>
+        <span class="px-2.5 py-1 rounded bg-orange-500/10 border border-orange-500/20 text-orange-300">EN 9100 · ISO/IEC 17025 · ISO 5725 · GUM</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Métrologie STSI Industrie -->
+  <section id="metrologie" class="border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <p class="eyebrow mb-3">Stage · avril à juin 2026 · 11 semaines</p>
+      <h2 class="text-3xl font-medium tracking-[-0.01em] t1">Métrologie et qualité chez STSI Industrie</h2>
+      <p class="mt-3 t2 max-w-3xl leading-relaxed">
+        STSI et Gillet Décolletage, Besançon. Usinage de haute précision et décolletage pour donneurs d'ordres critiques et grands comptes : <strong>Safran</strong>, <strong>MBDA</strong>, <strong>DGA</strong>, <strong>Orano</strong>, le <strong>CERN</strong>, <strong>Arkus</strong>, <strong>Dixie Microtechnique</strong> et <strong>Gucci</strong> (horlogerie de précision).
+      </p>
+
+      <!-- Badges donneurs d'ordres & secteurs -->
+      <div class="flex flex-wrap items-center gap-2 mt-4 text-xs font-mono">
+        <span class="text-slate-400 mr-1 text-[11px] uppercase tracking-wider">Donneurs d'ordres &amp; secteurs :</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">Safran · Aéro</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">MBDA · Défense</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">DGA · Armement</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">Orano · Nucléaire</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">CERN · Recherche</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">Arkus · Défense</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">Dixie Microtechnique · Médical</span>
+        <span class="px-2.5 py-1 rounded bg-[#131722] border hairline text-slate-200">Gucci · Horlogerie &amp; Luxe</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-8">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="card p-6">
+            <h3 class="text-base font-medium t1">Contrôle tridimensionnel sur MMT Wenzel LH 65</h3>
+            <ul class="list mt-4 space-y-2">
+              <li>Programmer les gammes de palpage sous Metrosoft Quartis : repère pièce, trajectoires avec points de dégagement anticollision, tolérancement géométrique GPS</li>
+              <li>Contrôler des pièces critiques à tolérances microniques : radiateurs de précision médicale (Dixie Microtechnique), logements de rotor aéronautiques et pièces pour les secteurs de la défense (MBDA) et du nucléaire (Orano), en autonomie dès la 3e semaine</li>
+            </ul>
+          </div>
+          <div class="card p-6">
+            <h3 class="text-base font-medium t1">Préparation de l'audit EN 9100 / ISO 9001</h3>
+            <ul class="list mt-4 space-y-2">
+              <li>Rédiger une gamme d'autocontrôle sous Excel et la déployer en atelier avec les opérateurs et les régleurs</li>
+              <li>Appliquer le contrôle renforcé AQL grade 1 et suivre les dossiers FAI (First Article Inspection) et certificats matière</li>
+              <li>Étalonner micromètres et comparateurs sur cales étalons classe 2, et calculer les incertitudes de type A et B selon le GUM : U = ±0,0025 mm (k = 2)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4 Photos Réelles de Terrain STSI -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3 content-start">
+          <a href="assets/images/stsi_mmt_wenzel_lh65.jpg" target="_blank" class="figure">
+            <img src="assets/images/stsi_mmt_wenzel_lh65.jpg" alt="Machine à mesurer tridimensionnelle MMT Wenzel LH 65 utilisée chez STSI" class="h-36 object-cover w-full">
+            <span class="cap block">MMT Wenzel LH 65</span>
+          </a>
+          <a href="assets/images/stsi_rapport_quartis.jpg" target="_blank" class="figure">
+            <img src="assets/images/stsi_rapport_quartis.jpg" alt="Rapport de contrôle géométrique GPS sous Metrosoft Quartis" class="h-36 object-cover w-full">
+            <span class="cap block">Rapport Quartis</span>
+          </a>
+          <a href="assets/images/stsi_microscope_keyence.jpg" target="_blank" class="figure">
+            <img src="assets/images/stsi_microscope_keyence.jpg" alt="Contrôle optique dimensionnel au microscope Keyence" class="h-36 object-cover w-full">
+            <span class="cap block">Microscope Keyence</span>
+          </a>
+          <a href="assets/images/stsi_etalonnage_cales.jpg" target="_blank" class="figure">
+            <img src="assets/images/stsi_etalonnage_cales.jpg" alt="Étalonnage de micromètres sur jeu de cales étalons classe 2" class="h-36 object-cover w-full">
+            <span class="cap block">Étalonnage sur cales</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- FLAGSHIP ACADÉMIQUE : SONDE ÉCHOGRAPHIQUE CND (VERMON)            -->
+  <!-- ================================================================= -->
+  <section id="sonde" class="border-b hairline bg-[#080a10]">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-3">Projet d'Ingénierie Académique · Partenariat Industriel VERMON (Tours) · 115 h d'autonomie</p>
+          <h2 class="text-3xl font-medium tracking-[-0.01em] t1">Sonde échographique CND 6,51 MHz</h2>
+          <p class="mt-3 t2 max-w-3xl leading-relaxed">
+            À la suite de nos cours en électromagnétisme, instrumentation et matériaux, notre professeur principal nous a proposé de concevoir et réaliser une sonde échographique complète en collaboration directe avec <strong>VERMON</strong> (Tours), leader mondial des transducteurs ultrasonores piézoélectriques composites.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1.5 rounded bg-orange-500/10 border border-orange-500/20 text-orange-400 font-mono text-xs font-semibold">Co-responsables : Quentin &amp; Edgar (Pôle Tests &amp; CND)</span>
+          <span class="px-3 py-1.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-xs font-semibold">Caractérisation Bode 100 validée · Intégration en cours</span>
+        </div>
+      </div>
+
+      <!-- Plan coté vectoriel SVG de la sonde CND -->
+      <figure class="card mt-10 p-4 sm:p-8">
+        <svg class="drawing w-full h-auto" viewBox="-580 -230 1160 460" role="img" aria-label="Coupe architecturale cotée de la sonde échographique CND">
+          <!-- Axe de révolution -->
+          <line class="axis" x1="-480" y1="0" x2="480" y2="0"/>
+
+          <!-- Connecteur BNC coaxial 50 Ohms (arrière) -->
+          <rect class="outline" x="-360" y="-35" width="60" height="70" rx="2"/>
+          <rect class="outline" x="-340" y="-42" width="20" height="84" rx="2"/>
+          <rect class="outline" x="-300" y="-28" width="40" height="56"/>
+          <!-- Isolant téflon BNC -->
+          <rect x="-300" y="-18" width="40" height="36" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+          <!-- Âme centrale BNC (cuivre/or) -->
+          <rect x="-350" y="-4" width="90" height="8" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+
+          <!-- Corps de sonde cylindrique métallique (Blindage CEM Faraday) -->
+          <!-- Paroi supérieure -->
+          <path class="outline" d="M-260,-80 L180,-80 L180,-70 L-250,-70 L-250,-35 L-260,-35 Z"/>
+          <!-- Paroi inférieure -->
+          <path class="outline" d="M-260,80 L180,80 L180,70 L-250,70 L-250,35 L-260,35 Z"/>
+
+          <!-- Moletage ergonomique (hachures grip) -->
+          <g stroke="#64748b" stroke-width="1.5">
+            <line x1="-220" y1="-80" x2="-220" y2="-70"/><line x1="-200" y1="-80" x2="-200" y2="-70"/>
+            <line x1="-180" y1="-80" x2="-180" y2="-70"/><line x1="-160" y1="-80" x2="-160" y2="-70"/>
+            <line x1="-140" y1="-80" x2="-140" y2="-70"/><line x1="-120" y1="-80" x2="-120" y2="-70"/>
+            <line x1="-220" y1="70" x2="-220" y2="80"/><line x1="-200" y1="70" x2="-200" y2="80"/>
+            <line x1="-180" y1="70" x2="-180" y2="80"/><line x1="-160" y1="70" x2="-160" y2="80"/>
+            <line x1="-140" y1="70" x2="-140" y2="80"/><line x1="-120" y1="70" x2="-120" y2="80"/>
+          </g>
+
+          <!-- Manchon isolant interne Delrin/PTFE -->
+          <rect x="-240" y="-70" width="370" height="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+          <rect x="-240" y="62" width="370" height="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+
+          <!-- Backing acoustique (Amortisseur chargé en poudre de tungstène W) -->
+          <rect x="-240" y="-62" width="370" height="124" class="backing-core"/>
+          <!-- Texture de charge tungstène (points) -->
+          <g fill="#94a3b8" opacity="0.3">
+            <circle cx="-200" cy="-30" r="1.5"/><circle cx="-160" cy="-10" r="1.5"/><circle cx="-120" cy="-40" r="1.5"/>
+            <circle cx="-80" cy="-20" r="1.5"/><circle cx="-40" cy="-35" r="1.5"/><circle cx="0" cy="-15" r="1.5"/>
+            <circle cx="40" cy="-40" r="1.5"/><circle cx="80" cy="-25" r="1.5"/><circle cx="-180" cy="20" r="1.5"/>
+            <circle cx="-140" cy="40" r="1.5"/><circle cx="-100" cy="15" r="1.5"/><circle cx="-60" cy="35" r="1.5"/>
+            <circle cx="-20" cy="20" r="1.5"/><circle cx="20" cy="40" r="1.5"/><circle cx="60" cy="15" r="1.5"/>
+            <circle cx="100" cy="30" r="1.5"/><circle cx="-150" cy="0" r="1.5"/><circle cx="-50" cy="0" r="1.5"/>
+            <circle cx="50" cy="0" r="1.5"/><circle cx="110" cy="-10" r="1.5"/>
+          </g>
+
+          <!-- Fil conducteur central d'électrode chaude (âme 50 Ohms) -->
+          <line x1="-260" y1="0" x2="130" y2="0" class="copper-lead"/>
+          <circle cx="130" cy="0" r="4" fill="#f59e0b"/>
+
+          <!-- Pastille Piézoélectrique PZT-5A Mince (Ø 15 mm, épaisseur 195 µm) -->
+          <rect x="130" y="-60" width="16" height="120" rx="1" class="piezo-core"/>
+
+          <!-- Couche d'adaptation quart d'onde λ/4 (résine chargée Z = 7 MRayl) -->
+          <rect x="146" y="-60" width="10" height="120" rx="1" class="matching-layer"/>
+
+          <!-- Semelle de protection acoustique anti-usure -->
+          <rect x="156" y="-68" width="8" height="136" rx="2" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+
+          <!-- Reprise de masse (feuille cuivre vers corps métallique) -->
+          <path d="M156,-60 L170,-60 L170,-70" class="dim"/>
+          <path d="M156,60 L170,60 L170,70" class="dim"/>
+
+          <!-- Faisceau ultrasonore directif émis (ondes longitudinales) -->
+          <path d="M185,-45 A110,110 0 0,1 185,45" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3" fill="none" opacity="0.6"/>
+          <path d="M215,-60 A150,150 0 0,1 215,60" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity="0.4"/>
+          <path d="M245,-75 A190,190 0 0,1 245,75" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5 5" fill="none" opacity="0.25"/>
+
+          <!-- Cotes et annotations techniques -->
+          <!-- Cote Ø extérieur boîtier Ø 20 mm -->
+          <line class="ext" x1="180" y1="-80" x2="235" y2="-80"/>
+          <line class="ext" x1="180" y1="80" x2="235" y2="80"/>
+          <line class="dim" x1="225" y1="-80" x2="225" y2="80"/>
+          <line class="dim" x1="217" y1="-72" x2="233" y2="-88"/>
+          <line class="dim" x1="217" y1="88" x2="233" y2="72"/>
+          <text x="235" y="-40" font-size="12" fill="#eef0f5">Ø 20 mm</text>
+          <text x="235" y="-24" font-size="10" fill="#7a8296">boîtier blindé</text>
+
+          <!-- Cote longueur corps 45 mm (en bas) -->
+          <line class="ext" x1="-260" y1="90" x2="-260" y2="190"/>
+          <line class="ext" x1="164" y1="90" x2="164" y2="190"/>
+          <line class="dim" x1="-260" y1="180" x2="164" y2="180"/>
+          <line class="dim" x1="-268" y1="188" x2="-252" y2="172"/>
+          <line class="dim" x1="156" y1="188" x2="172" y2="172"/>
+          <text x="-48" y="200" font-size="14" text-anchor="middle" fill="#eef0f5">45 mm</text>
+
+          <!-- Légendes fléchées équilibrées haut/bas -->
+          <!-- 1. Connecteur BNC (en haut à gauche) -->
+          <polyline class="dim" points="-330,-42 -330,-140 -260,-140"/>
+          <text x="-250" y="-146" font-size="12" fill="#eef0f5">Connectique BNC blindée 50 Ω</text>
+          <text x="-250" y="-128" font-size="11" fill="#7a8296">reprise de masse coaxiale</text>
+
+          <!-- 2. Pastille PZT (en haut à droite) -->
+          <polyline class="dim" points="138,-60 170,-140 220,-140"/>
+          <text x="230" y="-146" font-size="12" fill="#f97316">Pastille PZT-5A (Ø 15,0 mm)</text>
+          <text x="230" y="-128" font-size="11" fill="#7a8296">e = 195 µm · fs = 6,51 MHz · Rs = 1,45 Ω</text>
+
+          <!-- 3. Backing tungstène (en bas à gauche) -->
+          <polyline class="dim" points="-60,62 -60,135 -10,135"/>
+          <text x="0" y="131" font-size="12" fill="#eef0f5">Backing époxy chargé tungstène (W)</text>
+          <text x="0" y="149" font-size="11" fill="#7a8296">Z visé ≈ 12 MRayl · assemblage en cours</text>
+
+          <!-- 4. Couche quart d'onde (en bas à droite) -->
+          <polyline class="dim" points="151,60 180,95 210,95"/>
+          <text x="220" y="91" font-size="12" fill="#38bdf8">Lame quart d'onde λ/4</text>
+          <text x="220" y="109" font-size="11" fill="#7a8296">Z cible ≈ 7,0 MRayl · calculée</text>
+
+          <!-- 5. Faisceau acoustique (à droite) -->
+          <polyline class="dim" points="245,0 275,0 295,0"/>
+          <text x="305" y="-4" font-size="12" fill="#eef0f5">Faisceau ultrasons CND</text>
+          <text x="305" y="14" font-size="11" fill="#7a8296">Pression rayonnée : 24,5 bars (eau)</text>
+        </svg>
+        <figcaption class="mt-4 text-xs font-mono t3 text-center">
+          Coupe longitudinale axiale de la sonde CND · Adaptation d'impédance PZT (33 MRayl) → λ/4 (7 MRayl) → Milieu (1,5 MRayl)
+        </figcaption>
+      </figure>
+
+      <!-- Tableau comparatif réel : Caractérisation Bode 100 des pastilles PZT -->
+      <div class="card p-6 mt-6">
+        <h3 class="text-sm font-mono uppercase tracking-wider text-orange-400 font-semibold mb-4">Campagne d'essais expérimentale sur banc Bode 100 (Bilan comparatif PZT-5A)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs font-mono border-collapse">
+            <thead>
+              <tr class="border-b border-white/10 text-slate-400">
+                <th class="py-2.5 pr-4 font-semibold">Grandeur mesurée / calculée</th>
+                <th class="py-2.5 px-4 font-semibold text-orange-400">Pastille 1 (Disque Mince · Sonde finale)</th>
+                <th class="py-2.5 px-4 font-semibold text-slate-300">Pastille 2 (Demi-Cercle Épais · Étalon)</th>
+                <th class="py-2.5 pl-4 font-semibold text-slate-400">Interprétation physique &amp; Loi</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5 t2">
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Géométrie &amp; Épaisseur (e)</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">Disque Ø 15,0 mm · e = 0,195 mm (195 µm)</td>
+                <td class="py-2.5 px-4">Demi-disque Ø 18,5 mm · e = 3,84 mm</td>
+                <td class="py-2.5 pl-4 text-slate-400">Pastille 2 ~20 fois plus épaisse (effet de masse)</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Capacité statique à 1 kHz (C0)</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">15,00 nF (|Z| = 10,59 kΩ, θ = -87,4°)</td>
+                <td class="py-2.5 px-4">2,25 nF (|Z| = 70,63 kΩ)</td>
+                <td class="py-2.5 pl-4 text-slate-400">C0 ∝ S/e : l'épaisseur micrométrique décuple la capacité</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Permittivité diélectrique (εr)</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">εr ≈ 1 870 (PZT-5A dopé soft)</td>
+                <td class="py-2.5 px-4">εr ≈ 725 (effet de bord géométrique)</td>
+                <td class="py-2.5 pl-4 text-slate-400">Confirme la formulation PZT-5A à fort couplage kt</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Fréquence de résonance fondamentale</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">fs = 6,509 MHz (Transition à 6,01 MHz)</td>
+                <td class="py-2.5 px-4">f0 = 534 kHz (0,534 MHz)</td>
+                <td class="py-2.5 pl-4 text-slate-400">f0 ∝ 1/e : vérification exacte de la résonance demi-onde</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Célérité acoustique déduite (v)</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">— (mode couplé haute fréquence)</td>
+                <td class="py-2.5 px-4 font-bold text-emerald-400">v = 2·e·f0 = 4 101 m/s</td>
+                <td class="py-2.5 pl-4 text-slate-400">Parfaitement conforme à la vitesse tabulée du PZT-5A</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Résistance série à résonance (Rs)</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">Rs = 1,45 Ω (Courant crête 69,1 A sous 100 V)</td>
+                <td class="py-2.5 px-4">Rs = 1 365 Ω au fondamental</td>
+                <td class="py-2.5 pl-4 text-slate-400">Rs 940 fois plus faible : rendement d'émission maximal</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Comportement harmonique</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">Mode d'épaisseur pur haute fréquence</td>
+                <td class="py-2.5 px-4 font-bold text-yellow-400">Harmonique 3 (1,62 MHz) &amp; 5 (2,72 MHz)</td>
+                <td class="py-2.5 pl-4 text-slate-400">Accord à 1,2 % sur la loi impaire fn = (2n+1)·f0</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pr-4 font-medium t1">Accélération &amp; Pression rayonnée</td>
+                <td class="py-2.5 px-4 text-orange-300 font-bold">a = 6,8 millions de g · p = 24,5 bars</td>
+                <td class="py-2.5 px-4">a = 46 000 g · p = 2,0 bars</td>
+                <td class="py-2.5 pl-4 text-slate-400">Gradient de pression 12× supérieur : pulse ultra-court en CND</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 4 Piliers d'ingénierie de la Sonde -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div class="card p-6">
+          <h3 class="text-base font-medium t1">1. Caractérisation vectorielle au Bode 100</h3>
+          <ul class="list mt-4 space-y-2 text-xs leading-relaxed">
+            <li>Étude comparative sur analyseur d'impédance <strong>OMICRON Lab Bode 100</strong> entre le disque actif mince (e = 195 µm) et la pastille étalon épaisse (e = 3,84 mm).</li>
+            <li>Mesure diélectrique à 1,002 kHz révélant C0 = 15,00 nF et une permittivité relative εr ≈ 1 870, validant sans ambiguïté la nuance PZT-5A (Navy Type II) à très fort couplage électromécanique.</li>
+            <li>Détection de la résonance série à fs = 6,509 MHz avec une résistance série ultra-faible Rs = 1,45 Ω garantissant un rendement de transduction électroacoustique optimal.</li>
+            <li>Vérification expérimentale de la vitesse acoustique longitudinale sur l'échantillon étalon : v = 2·e·f0 = 4 101 m/s (conforme à la valeur tabulée de 4 100 m/s), et excitation des harmoniques impaires H3 (1,622 MHz, accord à 1,2 %) et H5 (2,72 MHz).</li>
+          </ul>
+        </div>
+
+        <div class="card p-6">
+          <h3 class="text-base font-medium t1">2. Dynamique particulaire &amp; Pression acoustique rayonnée</h3>
+          <ul class="list mt-4 space-y-2 text-xs leading-relaxed">
+            <li>Application des équations constitutives piézoélectriques (norme IEEE 176) : démonstration du déplacement absolu invariant Δe = d33 · U = 40 nm sous 100 V (d33 = 400 pC/N).</li>
+            <li>Pour la pastille mince (e = 195 µm), le champ électrique interne atteint 5,13 kV/cm (20 fois supérieur à la pastille épaisse), induisant une vitesse particulaire dynamique de 1,63 m/s à la résonance.</li>
+            <li>Accélération de surface phénoménale de 6,67 × 10⁷ m/s² (soit <strong>6,8 millions de g</strong>) générant dans l'eau une pression acoustique instantanée p = Z·v = <strong>2,45 MPa (24,5 bars)</strong>.</li>
+            <li>Absorption d'une puissance électrique instantanée crête de 6,9 kW (Ipic = 69,1 A) sous impulsion de 100 V, assurant l'émission d'un front d'onde à très fort gradient pour une résolution axiale d'exception en CND.</li>
+          </ul>
+        </div>
+
+        <div class="card p-6">
+          <h3 class="text-base font-medium t1">3. Acoustique, Adaptation quart d'onde &amp; Backing</h3>
+          <ul class="list mt-4 space-y-2 text-xs leading-relaxed">
+            <li>Dimensionnement de la lame d'adaptation quart d'onde λ/4 (impédance géométrique cible Z = √(Zpzt·Z0) ≈ 7,0 MRayl) pour maximiser le transfert d'énergie acoustique vers le milieu récepteur.</li>
+            <li>Étude et préparation du backing absorbant en résine époxy chargée en poudre de tungstène (W) visant une impédance acoustique élevée pour étouffer l'onde arrière et limiter les réverbérations parasites.</li>
+            <li>Chaîne de traitement Python prête et validée sur signal synthétique de test (enveloppe de Hilbert et FFT à -6 dB vérifiant le critère bande passante &ge; 50 %) avant les essais physiques en cuve à eau.</li>
+          </ul>
+        </div>
+
+        <div class="card p-6">
+          <h3 class="text-base font-medium t1">4. Conception CAO 3D &amp; Pilotage transverse</h3>
+          <ul class="list mt-4 space-y-2 text-xs leading-relaxed">
+            <li>Modélisation sous SolidWorks du boîtier cylindrique métallique faisant office de <strong>cage de Faraday</strong> (blindage CEM contre les bruits parasites RF du banc d'essai).</li>
+            <li>Intégration prévue d'un manchon isolant interne en Delrin/PTFE, d'une chambre de coulée du backing et d'une connectique coaxiale 50 Ω (BNC/SMA) avec reprise de masse périphérique.</li>
+            <li>Rôle de <strong>Co-responsables Pôle Tests &amp; Banc CND</strong> (Quentin &amp; Edgar) : coordination transverse avec l'équipe Matériaux (MCPC) pour la caractérisation des pastilles et suivi du cahier des charges avec les ingénieurs de <strong>VERMON</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Données expérimentales et courbes côte à côte -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+        <div class="card p-4 flex flex-col">
+          <div class="flex justify-between items-center mb-3 text-xs font-mono t2">
+            <span class="font-semibold text-slate-200">Banc Pulse-Écho &amp; FFT (Python)</span>
+            <span class="text-orange-400">Chaîne Python validée (signal test)</span>
+          </div>
+          <a href="assets/images/fiche_caracterisation_vermon.png" target="_blank" class="figure bg-[#0b0d14] rounded p-1 flex-1 flex items-center justify-center">
+            <img src="assets/images/fiche_caracterisation_vermon.png" alt="Validation de la chaîne Python Pulse-Écho sur signal synthétique de test" class="w-full h-auto object-contain max-h-72">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Validation de l'algorithme d'extraction (analyse_pulse_echo.py) sur signal synthétique de test : enveloppe de Hilbert et mesure de bande passante à -6 dB (59,9 %, critère &ge; 50 %) préalables aux tirs en cuve.
+          </p>
+        </div>
+
+        <div class="card p-4 flex flex-col">
+          <div class="flex justify-between items-center mb-3 text-xs font-mono t2">
+            <span class="font-semibold text-slate-200">Spectres d'impédance comparatifs Bode 100</span>
+            <span class="text-orange-400">Campagne Quentin &amp; Edgar (réel)</span>
+          </div>
+          <a href="assets/images/sonde_impedance_bode100.png" target="_blank" class="figure bg-[#0b0d14] rounded p-1 flex-1 flex items-center justify-center">
+            <img src="assets/images/sonde_impedance_bode100.png" alt="Spectre d'impédance comparatif mesuré au Bode 100" class="w-full h-auto object-contain max-h-72">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Mesures réelles Bode 100 : Pastille 1 mince (fs = 6,51 MHz, Rs = 1,45 Ω, C0 = 15,0 nF) vs Pastille 2 épaisse (fondamental 534 kHz, v = 4 101 m/s, harmoniques 3 et 5).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- FLAGSHIP PERSONNEL : DRONE MONOPLAN ORION-120 (1,20 m)            -->
+  <!-- ================================================================= -->
+  <section id="orion" class="border-b hairline bg-[#07080d]">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-3">Projet personnel · depuis novembre 2026 · en cours</p>
+          <h2 class="text-3xl font-medium tracking-[-0.01em] t1">ORION-120, drone monoplan de 1,20 m</h2>
+          <p class="mt-3 t2 max-w-2xl">Aile haute, empennage en V, hélice propulsive. Phases 0–2 validées (aérodynamique XFLR5 et RDM PLA+ sous 6 g), modélisation SolidWorks (3 tronçons LW-PLA) en cours, fabrication et essais en vol planifiés.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="https://github.com/edgarferat-ux/ORION-120" target="_blank" class="btn btn-primary text-xs">
+            <svg class="w-4 h-4 mr-1.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+            Dépôt GitHub
+          </a>
+          <a href="dossier-orion120.html" class="btn btn-secondary">Dossier technique</a>
+        </div>
+      </div>
+
+      <!-- Plan coté vectoriel SVG du drone ORION-120 -->
+      <figure class="card mt-10 p-4 sm:p-8">
+        <svg class="drawing w-full h-auto" viewBox="-720 -330 1440 1030" role="img" aria-label="Vue de dessus cotée du drone ORION-120">
+          <polygon class="outline" points="-600,-32.5 0,-50 600,-32.5 600,97.5 0,150 -600,97.5"/>
+          <line class="axis" x1="-590" y1="0" x2="590" y2="0"/>
+          <polygon class="outline" points="-200,530 0,517.5 200,530 200,610 0,647.5 -200,610"/>
+          <rect class="outline" x="-6" y="160" width="12" height="490" rx="3"/>
+          <path class="outline" d="M0,-262 C24,-258 32,-200 32,-140 L32,150 C32,166 20,172 0,172 C-20,172 -32,166 -32,150 L-32,-140 C-32,-200 -24,-258 0,-262 Z"/>
+          <line x1="-78" y1="186" x2="78" y2="186" stroke="#7a8296" stroke-width="3" stroke-linecap="round"/>
+
+          <g transform="translate(0,15)">
+            <circle class="cg-ring" r="13"/>
+            <path class="cg-fill" d="M0,0 L13,0 A13,13 0 0,1 0,13 Z"/>
+            <path class="cg-fill" d="M0,0 L-13,0 A13,13 0 0,1 0,-13 Z"/>
+          </g>
+          <polyline class="dim" points="14,24 150,250 180,250"/>
+          <text x="188" y="256" font-size="18">CG à 80 mm du bord d'attaque</text>
+          <text x="188" y="280" font-size="16" fill="#7a8296">marge statique 12 %</text>
+
+          <line class="ext" x1="-600" y1="-40" x2="-600" y2="-205"/>
+          <line class="ext" x1="600" y1="-40" x2="600" y2="-205"/>
+          <line class="dim" x1="-600" y1="-190" x2="600" y2="-190"/>
+          <line class="dim" x1="-608" y1="-182" x2="-592" y2="-198"/>
+          <line class="dim" x1="592" y1="-182" x2="608" y2="-198"/>
+          <text x="0" y="-202" font-size="20" text-anchor="middle" fill="#eef0f5">1 200</text>
+
+          <line class="ext" x1="606" y1="-32.5" x2="672" y2="-32.5"/>
+          <line class="ext" x1="606" y1="97.5" x2="672" y2="97.5"/>
+          <line class="dim" x1="660" y1="-32.5" x2="660" y2="97.5"/>
+          <line class="dim" x1="652" y1="-24.5" x2="668" y2="-40.5"/>
+          <line class="dim" x1="652" y1="105.5" x2="668" y2="89.5"/>
+          <text x="684" y="38" font-size="20" fill="#eef0f5">130</text>
+
+          <line class="ext" x1="-36" y1="-50" x2="-150" y2="-50"/>
+          <line class="ext" x1="-36" y1="150" x2="-150" y2="150"/>
+          <line class="dim" x1="-138" y1="-50" x2="-138" y2="150"/>
+          <line class="dim" x1="-146" y1="-42" x2="-130" y2="-58"/>
+          <line class="dim" x1="-146" y1="158" x2="-130" y2="142"/>
+          <text x="-150" y="56" font-size="20" text-anchor="end" fill="#eef0f5">200</text>
+
+          <line class="ext" x1="-260" y1="0" x2="-330" y2="0"/>
+          <line class="ext" x1="-210" y1="550" x2="-330" y2="550"/>
+          <line class="dim" x1="-318" y1="0" x2="-318" y2="550"/>
+          <line class="dim" x1="-326" y1="8" x2="-310" y2="-8"/>
+          <line class="dim" x1="-326" y1="558" x2="-310" y2="542"/>
+          <text x="-332" y="282" font-size="20" text-anchor="end" fill="#eef0f5">550</text>
+          <text x="-332" y="306" font-size="15" text-anchor="end" fill="#7a8296">bras de levier</text>
+
+          <polyline class="dim" points="420,0 455,-90 475,-90"/>
+          <text x="480" y="-84" font-size="15">clés PLA+ 14→8 mm</text>
+          <polyline class="dim" points="200,570 260,570"/>
+          <text x="270" y="566" font-size="18">empennage en V, NACA 0009</text>
+          <text x="270" y="590" font-size="16" fill="#7a8296">423 cm², dièdre 37°</text>
+          <polyline class="dim" points="78,186 130,140 160,140"/>
+          <text x="168" y="146" font-size="16">hélice propulsive</text>
+
+          <g transform="translate(470,450)">
+            <text x="0" y="-60" font-size="15" text-anchor="middle" fill="#7a8296">vue arrière</text>
+            <polyline class="outline" points="-80,0 0,60 80,0" stroke-width="2"/>
+            <line class="axis" x1="0" y1="0" x2="0" y2="80"/>
+            <path class="dim" d="M 30,60 A 30,30 0 0,0 21,38"/>
+            <text x="45" y="42" font-size="15" fill="#eef0f5">37°</text>
+          </g>
+        </svg>
+        <figcaption class="mt-4 text-xs font-mono t3 text-center">
+          Vue de dessus cotée · Cotes en mm
+        </figcaption>
+      </figure>
+
+      <!-- Spécifications et piliers d'ingénierie ORION-120 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+        <div class="card p-6">
+          <h3 class="text-xs font-mono uppercase tracking-wider text-orange-400 font-semibold mb-4">Caractéristiques</h3>
+          <table class="spec w-full text-xs">
+            <tr><td>Envergure</td><td>1,20 m</td></tr>
+            <tr><td>Surface alaire</td><td>19,8 dm²</td></tr>
+            <tr><td>Allongement</td><td>7,27</td></tr>
+            <tr><td>Masse max</td><td>1,10 kg</td></tr>
+            <tr><td>Charge alaire</td><td>55,6 g/dm²</td></tr>
+            <tr><td>Décrochage</td><td>9,0 m/s</td></tr>
+            <tr><td>Finesse max</td><td>11,4</td></tr>
+            <tr><td>Autonomie estimée</td><td>46 min (3S 3000) / 62 min (3S 4200)</td></tr>
+            <tr><td>Facteur de charge ultime</td><td>6 g</td></tr>
+          </table>
+        </div>
+
+        <div class="card p-6 md:col-span-2 space-y-6">
+          <div>
+            <h3 class="text-sm font-medium t1">Aérodynamique et stabilité (XFLR5)</h3>
+            <p class="mt-2 text-xs t2 leading-relaxed">
+              Comparaison de 4 profils à Re = 140 000 sous XFoil. Le SD7037 est retenu pour sa finesse en croisière (Cl/Cd = 55,4, max 64,5) et son décrochage doux. Vrillage négatif de -1,5° au saumon pour que l'emplanture décroche en premier. Stabilité longitudinale validée en VLM2 avec point neutre à 100,3 mm et CG à 80 mm (marge statique 12 %).
+            </p>
+          </div>
+          <div class="border-t border-[#1e2330] pt-4">
+            <h3 class="text-sm font-medium t1">Structure et tenue mécanique (RDM)</h3>
+            <p class="mt-2 text-xs t2 leading-relaxed">
+              Clés d'ailes étagées imprimées à plat en PLA+ (Ø 14/6 → 12/5 → 8 mm, sans carbone) reprenant l'intégralité du moment de flexion de 8,24 N·m à l'emplanture sous 6 g. Contrainte calculée à 31,7 MPa pour 45 MPa admissibles (+42 % de marge). Cellule découpée en 3 tronçons pour plateau d'impression 220 mm en LW-PLA.
+            </p>
+          </div>
+          <div class="border-t border-[#1e2330] pt-4">
+            <h3 class="text-sm font-medium t1">Architecture avionique prévue (INAV)</h3>
+            <p class="mt-2 text-xs t2 leading-relaxed">
+              Architecture définie autour d'une carte Matek F405-WING-V2 : mixage des ruddervators, télémétrie ELRS, GPS/boussole M10Q-5883 (failsafe Return-to-Home) et script Python préparé pour l'exploitation des logs Blackbox. Traitement des risques de lancer main dans l'AMDEC système.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Courbes de performance ORION-120 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div class="card p-4">
+          <a href="assets/images/orion120_performances.png" target="_blank" class="figure bg-white rounded p-1 block">
+            <img src="assets/images/orion120_performances.png" alt="Performances calculées du drone ORION-120" class="w-full h-auto object-contain">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Puissance requise et autonomie selon la vitesse, calculées sous Python (avionique 10 W). Puissance minimale vers 11,7 m/s, soit ≈ 46 min en 3S 3 000 mAh (≈ 62 min en 3S 4 200 mAh P42A).
+          </p>
+        </div>
+        <div class="card p-4">
+          <a href="assets/images/orion120_polaire.png" target="_blank" class="figure bg-white rounded p-1 block">
+            <img src="assets/images/orion120_polaire.png" alt="Polaire parabolique estimée de l'avion complet" class="w-full h-auto object-contain">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Polaire parabolique de l'avion complet, CD0 = 0,035 et e = 0,8.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- PROJET QUALITÉ LABO : ACCRÉDITATION ISO/IEC 17025 — FLORA-LAB     -->
+  <!-- ================================================================= -->
+  <section id="floralab" class="border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-3">Projet Académique · IUT de Blois · 2026 – En cours · Responsable Projet (RP)</p>
+          <h2 class="text-3xl font-medium tracking-[-0.01em] t1">Accréditation Laboratoire ISO/IEC 17025 — Projet FLORA-LAB</h2>
+          <p class="mt-3 t2 max-w-3xl leading-relaxed">
+            Validation métrologique et qualité d'une méthode de dosage de la Rhodamine B par spectrofluorimétrie (<strong>Jasco FP-8200</strong>) dans le cadre d'une démarche d'accréditation <strong>ISO/IEC 17025</strong> et de maîtrise statistique selon la norme <strong>ISO 5725</strong>.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1.5 rounded bg-orange-500/10 border border-orange-500/20 text-orange-400 font-mono text-xs font-semibold whitespace-nowrap">ISO/IEC 17025 · ISO 5725</span>
+          <span class="px-3 py-1.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono text-xs font-semibold whitespace-nowrap">CV &lt; 0,5 % · R² = 0,998 (0–252 µg/L)</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+        <div class="card p-6">
+          <p class="text-xs font-mono text-orange-400 uppercase font-semibold mb-2">Linéarité &amp; Filtre interne</p>
+          <h3 class="text-base font-medium t1 mb-2">Gamme 0–504 µg/L &amp; R&amp;R (RStudio)</h3>
+          <p class="text-xs t2 leading-relaxed">
+            Excellente répétabilité de lecture (<strong>CV &lt; 0,5 %</strong>) ; identification d'un effet de filtre interne au-delà de 250 µg/L (<strong>R² = 0,998</strong> sur 0–252 µg/L vs 0,9835 sur 0–504 µg/L, pente -15,2 %) conduisant à borner le domaine linéaire ; campagne R&amp;R randomisée (3 opérateurs) et script R (<code>SixSigma</code>) en cours.
+          </p>
+        </div>
+        <div class="card p-6">
+          <p class="text-xs font-mono text-orange-400 uppercase font-semibold mb-2">AMDEC Processus &amp; Chantier 5S</p>
+          <h3 class="text-base font-medium t1 mb-2">Matrice DOC-QUAL-AMDEC-01</h3>
+          <p class="text-xs t2 leading-relaxed">
+            Cotation de 11 modes de défaillance du poste de spectrofluorimétrie (grille AIAG-VDA et IPR) et déploiement du 5S en laboratoire : stockage de la verrerie opaque hors lumière, zone d'écart identifiée et suivi hebdomadaire d'équipe.
+          </p>
+        </div>
+        <div class="card p-6">
+          <p class="text-xs font-mono text-orange-400 uppercase font-semibold mb-2">Traçabilité SI &amp; FNC §6.5</p>
+          <h3 class="text-base font-medium t1 mb-2">Raccordement &amp; Quarantaine PJ20-4</h3>
+          <p class="text-xs t2 leading-relaxed">
+            Raccordement au matériau de référence certifié NIST (<strong>CRM 455 µg/L</strong>) et à la balance étalonnée <code>IUTCHB01</code> ; ouverture de la fiche de non-conformité <strong>NC-EQ-PIP20-01</strong> avec retrait de la pipette PJ20-4 et vérification gravimétrique.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-8">
+        <div class="card p-4">
+          <a href="assets/images/floralab_rr_rhodamine.png" target="_blank" class="figure bg-white rounded p-1 block">
+            <img src="assets/images/floralab_rr_rhodamine.png" alt="Étude pilote Gage R&amp;R sous RStudio — Dosage Rhodamine B" class="w-full h-auto object-contain max-h-72">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Étude pilote Gage R&amp;R sous RStudio (0,5 à 10 µg/L, 3 opérateurs : Adrien, Edgar, Naël) sur Jasco FP-8200.
+          </p>
+        </div>
+        <div class="card p-4">
+          <a href="assets/images/floralab_chaine_si.png" target="_blank" class="figure bg-white rounded p-1 block">
+            <img src="assets/images/floralab_chaine_si.png" alt="Chaîne de raccordement métrologique SI du projet FLORA-LAB" class="w-full h-auto object-contain max-h-72">
+          </a>
+          <p class="mt-3 text-xs t3">
+            Chaîne de raccordement au Système International (SI) et état lucide des preuves métrologiques (§6.5 ISO/IEC 17025).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- CONCOURS INNOVATION : HACKATHON 24H BOOSTER SOLIDE (ROXEL)        -->
+  <!-- ================================================================= -->
+  <section id="booster" class="border-b hairline">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-3">Concours d'innovation · Enjeux industriels Roxel · Aérocentre &amp; GIFAS · Novembre 2025</p>
+          <h2 class="text-3xl font-medium tracking-[-0.01em] t1">Moduler la poussée d'un booster à propergol solide</h2>
+          <p class="mt-3 t2 max-w-3xl leading-relaxed">
+            Problématique industrielle en lien direct avec <strong>Roxel</strong> (leader européen de la propulsion tactique pour missiles et systèmes d'armement, groupe <strong>Safran</strong> &amp; <strong>MBDA</strong>). Projet récompensé par la 4<sup>e</sup> place et le <strong>Prix Coup de Cœur du Jury</strong> parmi des équipes d'écoles d'ingénieurs et d'universités.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1.5 rounded bg-orange-500/10 border border-orange-500/20 text-orange-400 font-mono text-xs font-semibold whitespace-nowrap">Coup de cœur du jury · GIFAS</span>
+          <span class="px-3 py-1.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono text-xs font-semibold whitespace-nowrap">Enjeux Roxel (Safran / MBDA)</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-10 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="card p-6">
+            <h3 class="text-base font-medium t1">Principe technique de modulation (Propulsion tactique Roxel)</h3>
+            <p class="mt-2 text-xs sm:text-sm t2 leading-relaxed">
+              Contrairement aux moteurs à ergols liquides facilement modulables par vannes, un propulseur solide de missile brûle à régime imposé par la géométrie du bloc de poudre. Pour répondre aux besoins d'adaptation de trajectoire et de vitesse des missiles d'armement développés par <strong>Roxel</strong>, nous avons conçu l'intégration d'un <strong>pointeau mobile axial en matériau réfractaire</strong> dans l'axe de la tuyère.
+            </p>
+            <ul class="list mt-4 space-y-2 text-xs">
+              <li>Translation axiale asservie pour faire varier continûment la section au col de tuyère (At).</li>
+              <li>Régulation dynamique de la pression en chambre de combustion et du débit massique éjecté.</li>
+              <li>Profilage aérodynamique interne garantissant l'absence de décollement d'onde de choc dans le divergent.</li>
+            </ul>
+          </div>
+
+          <div class="card p-6">
+            <h3 class="text-base font-medium t1">Conception CAO 3D &amp; Maquette d'écoulement soutenue en 24h</h3>
+            <p class="mt-2 text-xs sm:text-sm t2 leading-relaxed">
+              Modélisation complète de la coupe axiale sous logiciel de CAO 3D et fabrication physique d'une maquette d'écoulement pour visualiser les lignes de courant gazeuses devant les experts de Roxel, du GIFAS et d'Aérocentre.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+          <a href="assets/images/24h_innovation_cao_booster.jpg" target="_blank" class="figure">
+            <img src="assets/images/24h_innovation_cao_booster.jpg" alt="Coupe CAO du booster à pointeau" class="h-64 object-cover w-full">
+            <span class="cap block">Coupe axiale CAO 3D</span>
+          </a>
+          <a href="assets/images/24h_innovation_maquette.jpg" target="_blank" class="figure">
+            <img src="assets/images/24h_innovation_maquette.jpg" alt="Maquette d'écoulement" class="h-64 object-cover w-full">
+            <span class="cap block">Maquette d'écoulement</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- COMPÉTENCES : BUT MESURES PHYSIQUES (BLOIS) & INGÉNIERIE          -->
+  <!-- ================================================================= -->
+  <section id="competences" class="border-b hairline bg-[#080a10]">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-3">Référentiel National · IUT de Blois · Parcours Techniques d'Instrumentation</p>
+          <h2 class="text-3xl font-medium tracking-[-0.01em] t1">Compétences du BUT Mesures Physiques</h2>
+          <p class="mt-3 t2 max-w-3xl leading-relaxed">
+            Formation pluridisciplinaire d'ingénierie de mesure appliquée aux environnements exigeants (aéronautique, spatial, défense). Les <strong>Niveaux 1 et 2 (S1–S4)</strong> des 5 compétences du diplôme sont validés ; le <strong>Niveau 3 (S5–S6)</strong> est en cours de validation par projets et stage.
+          </p>
+        </div>
+        <span class="px-3 py-1.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-mono text-xs">Bac+3 (en cours) · 180 ECTS</span>
+      </div>
+
+      <!-- 5 Compétences Référentiel National BUT MP -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+        <!-- Compétence 1 -->
+        <div class="card p-6 border-t-2 border-t-orange-500">
+          <div class="flex justify-between items-start mb-3">
+            <span class="text-[11px] font-mono font-semibold text-orange-400 uppercase">Compétence 1</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-500/10 text-orange-300">Niv. 1–2 validés · Niv. 3 en cours</span>
+          </div>
+          <h3 class="text-base font-medium t1">Mesurer &amp; Estimer les Incertitudes</h3>
+          <p class="mt-2 text-xs t2 leading-relaxed">
+            Choisir la chaîne de mesure adaptée, étalonner les instruments et valider la conformité métrologique selon le GUM.
+          </p>
+          <ul class="list mt-4 space-y-1.5 text-xs">
+            <li><strong>MMT 3D :</strong> Wenzel LH 65, Metrosoft Quartis, calage repère pièce et palpage micronique</li>
+            <li><strong>Tolérancement GPS :</strong> ISO 1101, ISO 2768, défauts de forme, orientation et position</li>
+            <li><strong>Incertitudes GUM :</strong> Bilans type A (Student) et type B (dérive, thermique, résolution)</li>
+            <li><strong>Étalonnage :</strong> Cales étalons classe 2, micromètres, comparateurs, microscope Keyence</li>
+          </ul>
+        </div>
+
+        <!-- Compétence 2 -->
+        <div class="card p-6 border-t-2 border-t-orange-500">
+          <div class="flex justify-between items-start mb-3">
+            <span class="text-[11px] font-mono font-semibold text-orange-400 uppercase">Compétence 2 · Spécialité TI</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-500/10 text-orange-300">Niv. 1–2 validés · Niv. 3 en cours</span>
+          </div>
+          <h3 class="text-base font-medium t1">Chaînes de Mesure &amp; Instrumentation</h3>
+          <p class="mt-2 text-xs t2 leading-relaxed">
+            Mettre en œuvre des capteurs industriels, conditionner les signaux analogiques et automatiser les acquisitions.
+          </p>
+          <ul class="list mt-4 space-y-1.5 text-xs">
+            <li><strong>Capteurs :</strong> Piézoélectriques, jauges d'extensométrie (Wheatstone), PT100, thermocouples K</li>
+            <li><strong>Conditionnement :</strong> Amplificateurs d'instrumentation, filtres actifs, adaptation d'impédance</li>
+            <li><strong>Bus &amp; DAQ :</strong> Cartes d'acquisition, liaisons série, bus I2C/SPI, protocole VISA/SCPI</li>
+            <li><strong>Bancs &amp; Protocoles d'essais :</strong> Analyseur d'impédance Bode 100, oscilloscopes numériques, générateurs arbitraires</li>
+          </ul>
+        </div>
+
+        <!-- Compétence 3 -->
+        <div class="card p-6 border-t-2 border-t-orange-500">
+          <div class="flex justify-between items-start mb-3">
+            <span class="text-[11px] font-mono font-semibold text-orange-400 uppercase">Compétence 3</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-500/10 text-orange-300">Niv. 1–2 validés · Niv. 3 en cours</span>
+          </div>
+          <h3 class="text-base font-medium t1">Caractérisation Physique &amp; CND</h3>
+          <p class="mt-2 text-xs t2 leading-relaxed">
+            Caractériser les propriétés mécaniques, thermiques et ultrasonores des matériaux structuraux.
+          </p>
+          <ul class="list mt-4 space-y-1.5 text-xs">
+            <li><strong>CND Ultrasons :</strong> Caractérisation RF Bode 100 de pastilles PZT, chaîne pulse-écho et atténuation</li>
+            <li><strong>Essais mécaniques :</strong> Machines de traction/compression (INSTRON), dureté Vickers, DRX</li>
+            <li><strong>RDM :</strong> Contraintes de flexion et dimensionnement RDM en polymères techniques (PLA+ / LW-PLA)</li>
+            <li><strong>Thermique :</strong> Mesures de flux conductif, convectif et radiatif, bilans thermiques</li>
+          </ul>
+        </div>
+
+        <!-- Compétence 4 -->
+        <div class="card p-6 border-t-2 border-t-orange-500">
+          <div class="flex justify-between items-start mb-3">
+            <span class="text-[11px] font-mono font-semibold text-orange-400 uppercase">Compétence 4</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-500/10 text-orange-300">Niv. 1–2 validés · Niv. 3 en cours</span>
+          </div>
+          <h3 class="text-base font-medium t1">Démarche Qualité &amp; Amélioration</h3>
+          <p class="mt-2 text-xs t2 leading-relaxed">
+            Déployer les référentiels normatifs industriels et fiabiliser la conformité en laboratoire comme en atelier.
+          </p>
+          <ul class="list mt-4 space-y-1.5 text-xs">
+            <li><strong>Normes Aéro &amp; BPL :</strong> EN 9100, ISO 9001, ISO/IEC 17025 (FLORA-LAB), ISO 5725, QHSSE</li>
+            <li><strong>Dossiers FAI :</strong> First Article Inspection selon EN 9102, contrôle échantillonné AQL 1</li>
+            <li><strong>Outils &amp; Documentation :</strong> Gammes et procédures atelier, rapports d'études, 5S, AMDEC processus (AIAG-VDA)</li>
+            <li><strong>Raccordement :</strong> Traçabilité métrologique au Système International (SI)</li>
+          </ul>
+        </div>
+
+        <!-- Compétence 5 -->
+        <div class="card p-6 border-t-2 border-t-orange-500 lg:col-span-2">
+          <div class="flex justify-between items-start mb-3">
+            <span class="text-[11px] font-mono font-semibold text-orange-400 uppercase">Compétence 5</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-500/10 text-orange-300">Niv. 1–2 validés · Niv. 3 en cours</span>
+          </div>
+          <h3 class="text-base font-medium t1">Concevoir un Dispositif &amp; Piloter un Projet</h3>
+          <p class="mt-2 text-xs t2 leading-relaxed">
+            Concevoir un système de mesure de A à Z en réponse à un cahier des charges industriel, de la CAO jusqu'aux essais.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 text-xs">
+            <ul class="list space-y-1.5">
+              <li><strong>CAO 3D &amp; Plans :</strong> SolidWorks, Autodesk Inventor, lecture/mises en plan, modélisation volumique/surfacique</li>
+              <li><strong>Prototypage :</strong> Impression 3D (FDM, PLA+, LW-PLA moussé), usinage conventionnel</li>
+            </ul>
+            <ul class="list space-y-1.5">
+              <li><strong>Automatique :</strong> Régulation PID (méthode de Broida), modélisation dynamique, Bode/Nyquist</li>
+              <li><strong>Management :</strong> Co-responsable Pôle Tests &amp; CND (VERMON, 115 h) et Responsable Projet FLORA-LAB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compétences d'Ingénierie Spécifiques (Développées en Autonomie & Projets) -->
+      <div class="mt-14">
+        <p class="eyebrow mb-3">Expertises complémentaires développées sur projets R&amp;D personnels et concours</p>
+        <h3 class="text-xl font-medium t1">Compétences d'ingénierie appliquée</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6">
+          <div class="card p-5">
+            <h4 class="text-xs font-mono uppercase text-orange-400 font-bold mb-2">Aérodynamique &amp; Vol</h4>
+            <ul class="list space-y-1.5 text-xs">
+              <li><strong>XFLR5 :</strong> Polaires XFoil à bas Re, VLM2, stabilité longitudinale et marge statique</li>
+              <li><strong>OpenRocket :</strong> Trajectoire balistique, positionnement du centre de poussée CP/CG</li>
+              <li><strong>BIA :</strong> Brevet d'Initiation Aéronautique (Mention Bien, Lagny-sur-Marne)</li>
+            </ul>
+          </div>
+
+          <div class="card p-5">
+            <h4 class="text-xs font-mono uppercase text-orange-400 font-bold mb-2">Structure &amp; Additif</h4>
+            <ul class="list space-y-1.5 text-xs">
+              <li><strong>LW-PLA Moussé :</strong> Impression allégée à 0,45 g/cm³ avec maîtrise du ratio masse/rigidité</li>
+              <li><strong>Clés d'ailes imprimées :</strong> Dimensionnement RDM de tubes étagés PLA+ (Ø 14/6 → 8 mm) sous 6 g</li>
+              <li><strong>Conception modulaire :</strong> Assemblage en tronçons emboîtables démontables</li>
+            </ul>
+          </div>
+
+          <div class="card p-5">
+            <h4 class="text-xs font-mono uppercase text-orange-400 font-bold mb-2">Architecture Avionique (ORION-120)</h4>
+            <ul class="list space-y-1.5 text-xs">
+              <li><strong>Contrôleur étudié :</strong> Architecture Matek F405-WING-V2 sous INAV (3 rails BEC séparés)</li>
+              <li><strong>Navigation &amp; Failsafe :</strong> Chaîne GPS/boussole M10Q-5883, liaison ELRS, logique Return-to-Home</li>
+              <li><strong>Bilan propulsion :</strong> Dimensionnement moteur brushless, ESC, autonomie 3S et essais Blackbox préparés</li>
+            </ul>
+          </div>
+
+          <div class="card p-5">
+            <h4 class="text-xs font-mono uppercase text-orange-400 font-bold mb-2">Code Scientifique</h4>
+            <ul class="list space-y-1.5 text-xs">
+              <li><strong>Python :</strong> FFT, traitement du signal, modélisation aéro, communication VISA/SCPI</li>
+              <li><strong>RStudio / R :</strong> Traitement statistique inférentiel, régressions et dispersion</li>
+              <li><strong>Excel Avancé :</strong> Matrices de calcul d'incertitudes et gammes de production</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil, engagements et Contact -->
+  <section id="contact">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-6 space-y-6">
+        <p class="eyebrow">Profil et atouts</p>
+        <h2 class="text-2xl font-medium t1">Engagement associatif, pilotage d'équipe et rigueur terrain</h2>
+        <p class="t2 text-sm leading-relaxed">
+          Autonome en contrôle industriel dès la 3<sup>e</sup> semaine chez STSI et habitué à coordonner des équipes techniques sur projets longs (FLORA-LAB, Sonde VERMON) comme sous contrainte courte (24h de l'Innovation).
+        </p>
+        <ul class="list space-y-2 text-xs">
+          <li><strong>Pilotage technique :</strong> Responsable Projet FLORA-LAB (ISO/IEC 17025), Co-responsable Pôle Tests &amp; CND VERMON, 4<sup>e</sup> place &amp; Coup de Cœur du Jury (Roxel / GIFAS).</li>
+          <li><strong>Vice-président du BDE Mesures Physiques (2025-2026) :</strong> Organisation d'événements inter-campus, partenariats et gestion budgétaire.</li>
+          <li><strong>Langues :</strong> Anglais niveau B2 (TOEIC en préparation 2026–2027, séjour d'immersion à Philadelphie — USA), Espagnol B2 technique.</li>
+          <li><strong>Sports de concentration &amp; rigueur :</strong> Volley-ball (esprit d'équipe), Golf et Tir à l'arc (précision, maîtrise de soi).</li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-6 space-y-6">
+        <p class="eyebrow">Me contacter</p>
+        <h2 class="text-2xl font-medium t1">Coordonnées</h2>
+        <div class="card p-6 divide-y divide-[#1e2330] text-sm">
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Téléphone</span>
+            <a href="tel:0624232031" class="font-mono t1 hover:text-white transition">06 24 23 20 31</a>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">E-mail</span>
+            <a href="mailto:edgarferat@gmail.com" class="font-mono text-orange-400 hover:underline">edgarferat@gmail.com</a>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Localisation</span>
+            <span class="font-mono t1">Villeparisis (77) · Blois (41)</span>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Permis</span>
+            <span class="font-mono t1">Permis B, véhiculé</span>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Aéronautique</span>
+            <span class="font-mono t1">BIA obtenu (mention Bien)</span>
+          </div>
+          <div class="py-2.5 flex justify-between items-center">
+            <span class="t2">Statut</span>
+            <span class="font-mono t1">Nationalité française (éligible procédure d'habilitation)</span>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <a href="CV_Edgar_Ferat.pdf" target="_blank" class="btn btn-primary w-full justify-center">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            Consulter et télécharger mon CV complet (PDF A4)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="border-t hairline py-8 text-xs font-mono t3">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© 2026 Edgar Ferat · BUT Mesures Physiques Blois</span>
+      <span>Portfolio technique · edgarferat-ux.github.io</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

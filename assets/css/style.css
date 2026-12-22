@@ -1,0 +1,149 @@
+/* Dossier technique Edgar Ferat
+   Rampe neutre "ink", un seul accent (orange), Inter + JetBrains Mono.
+   Basé sur le skill unslop de Damir Sokolovsky (@heydamir), CC BY 4.0 */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-deep: #07080d;
+  --bg-page: #0b0d14;
+  --bg-card: #11141c;
+  --bg-raised: #1a1e28;
+  --line: rgba(238, 240, 245, 0.08);
+  --line-strong: rgba(238, 240, 245, 0.16);
+  --text-1: #eef0f5;
+  --text-2: #a3a9b8;
+  --text-3: #7a8296;
+  --accent: #f97316;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-1);
+  -webkit-font-smoothing: antialiased;
+}
+
+body { background: var(--bg-page); color: var(--text-1); overflow-x: hidden; }
+
+.mono { font-family: 'JetBrains Mono', monospace; }
+.tnum { font-variant-numeric: tabular-nums; }
+
+.t1 { color: var(--text-1); }
+.t2 { color: var(--text-2); }
+.t3 { color: var(--text-3); }
+.accent { color: var(--accent); }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.hairline { border-color: var(--line); }
+
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--text-3);
+}
+
+/* Boutons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 150ms var(--ease), border-color 150ms var(--ease);
+}
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--text-1);
+  color: #0b0d14;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.btn-primary:hover { background: #ffffff; }
+
+.btn-secondary {
+  background: var(--bg-raised);
+  color: var(--text-1);
+  border: 1px solid var(--line);
+}
+.btn-secondary:hover { border-color: var(--line-strong); background: #20252f; }
+
+.link { color: var(--text-2); text-decoration: none; transition: color 150ms var(--ease); }
+.link:hover { color: var(--text-1); }
+
+/* Figures et photos */
+.figure {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-deep);
+  transition: border-color 150ms var(--ease);
+}
+.figure:hover { border-color: var(--line-strong); }
+.figure img { display: block; width: 100%; }
+.figure figcaption, .figure .cap {
+  padding: 8px 12px;
+  font-size: 12px;
+  color: var(--text-3);
+  border-top: 1px solid var(--line);
+}
+
+/* Listes sobres */
+.list { list-style: none; }
+.list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--text-2);
+}
+.list li + li { margin-top: 8px; }
+.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 1px;
+  background: var(--text-3);
+}
+
+/* Tableau de spécifications */
+.spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+.spec td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.spec td:first-child { color: var(--text-2); }
+.spec td:last-child { text-align: right; font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; color: var(--text-1); }
+.spec tr:last-child td { border-bottom: none; }
+
+/* Plan coté ORION-120 et Sonde CND */
+.drawing text { font-family: 'JetBrains Mono', monospace; fill: var(--text-2); }
+.drawing .outline { fill: var(--bg-raised); stroke: #cbd2de; stroke-width: 2; stroke-linejoin: round; }
+.drawing .dim { stroke: var(--text-3); stroke-width: 1.5; fill: none; }
+.drawing .ext { stroke: var(--text-3); stroke-width: 1; stroke-dasharray: 2 4; fill: none; }
+.drawing .axis { stroke: var(--text-3); stroke-width: 1.5; stroke-dasharray: 14 6 2 6; fill: none; }
+.drawing .cg-fill { fill: var(--accent); }
+.drawing .cg-ring { fill: var(--bg-page); stroke: var(--accent); stroke-width: 2; }
+.drawing .piezo-core { fill: rgba(224, 90, 43, 0.28); stroke: var(--accent); stroke-width: 2; }
+.drawing .matching-layer { fill: rgba(56, 189, 248, 0.25); stroke: #38bdf8; stroke-width: 2; }
+.drawing .backing-core { fill: #131722; stroke: #475569; stroke-width: 1.5; }
+.drawing .copper-lead { stroke: #f59e0b; stroke-width: 2; fill: none; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-page); }
+::-webkit-scrollbar-thumb { background: #232733; border-radius: 4px; }

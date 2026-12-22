@@ -1,0 +1,11 @@
+# Notes internes, non publiées
+*.md
+docs/
+# CV ciblés par entreprise
+cv.html
+cv_bea.html
+cv_roxel.html
+# Images non utilisées par le site
+assets/cv_preview.png
+assets/images/p*_img*
+assets/images/turnover_pie_chart.png
